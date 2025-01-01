@@ -58,7 +58,7 @@ Result: Handheld Portal Generator × 1
 ### Unstable Handheld Portal Generator
 Ingredients: Aluminium Ingot × 2, Portal Generator × 1, Portal Repulsor × 1
 
-Result: Handheld Portal Generator × 1
+Result: Unstable Handheld Portal Generator × 1
 
 ![Unstable HPG](https://github.com/user-attachments/assets/417725e7-efc5-466d-9ca2-f4e00cf06008)
 
