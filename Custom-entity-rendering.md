@@ -29,4 +29,4 @@ This function is not mandatory and you most likely won't need it. It is called a
 
 In puzzle.mod.json, add an entrypoint "portalEntityRender" with a class implementing `IPortalEntityRendererInitialiser`
 
-In the class, add a method `initPortalEntityRenderers()`, in with you need to call `registerPortalEntityRenderer(Class<? extends Entity> clazz, IPortalEntityRenderer entityRenderer)` for every custom rendering class created previously.
+In the class, add a method `initPortalEntityRenderers()`, in which you need to call `registerPortalEntityRenderer(Class<? extends Entity> clazz, IPortalEntityRenderer entityRenderer)` for every custom rendering class created previously.
