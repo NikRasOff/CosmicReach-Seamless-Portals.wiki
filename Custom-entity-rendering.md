@@ -1,0 +1,32 @@
+You want your mod that adds custom entities to work with portals but the entities render all weird when seen through a portal? 
+
+Well then this page is for you!
+
+## How to do it
+### Setting up
+Firstly, download the jar of Seamless Portals and place it somewhere in your project.
+
+Then, add this line in your build.gradle in the dependencies section:
+
+`mod files('<path to the previously mentioned jar here>')`
+
+If everything is done correctly, upon reloading gradle, the jar should appear is an external library
+
+### Entity renderers
+For each entity you want to add a custom renderer to, create a class implementing `IPortalEntityRenderer`.
+
+Withing the class, there can be two functions:
+
+- `render(Entity entity, Camera renderCamera)`:
+
+This function actually renders the entity and is mandatory.
+
+- `advanceAnimations(Entity entity)`:
+
+This function is not mandatory and you most likely won't need it. It is called at the very end, after everything has been rendered. It is meant to advance animations.
+
+### Entrypoint
+
+In puzzle.mod.json, add an entrypoint "portalEntityRender" with a class implementing `IPortalEntityRendererInitialiser`
+
+In the class, add a method `initPortalEntityRenderers()`, in with you need to call `registerPortalEntityRenderer(Class<? extends Entity> clazz, IPortalEntityRenderer entityRenderer)` for every custom rendering class created previously.
