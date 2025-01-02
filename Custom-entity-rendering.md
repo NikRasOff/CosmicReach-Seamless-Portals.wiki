@@ -10,12 +10,12 @@ Then, add this line in your build.gradle in the dependencies section:
 
 `mod files('<path to the previously mentioned jar here>')`
 
-If everything is done correctly, upon reloading gradle, the jar should appear is an external library
+If everything is done correctly, upon reloading gradle, the jar should appear as an external library
 
 ### Entity renderers
 For each entity you want to add a custom renderer to, create a class implementing `IPortalEntityRenderer`.
 
-Withing the class, there can be two functions:
+Within the class, there can be two functions:
 
 - `render(Entity entity, Camera renderCamera)`:
 
