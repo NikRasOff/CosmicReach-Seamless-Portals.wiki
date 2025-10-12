@@ -21,6 +21,18 @@ Within the class, there can be two functions:
 
 This function actually renders the entity and is mandatory.
 
+- `renderDuplicate(Entity entity, Camera renderCamera, Portal portal)`
+
+This function renders a duplicate of the entity on the other side of the portal. It is mandatory.
+
+- `renderSliced(Entity entity, Camera renderCamera, Portal portal)`
+
+This function renders the entity as sliced, showing only part of it. It is mandatory.
+
+- `renderDuplicateSliced(Entity entity, Camera renderCamera, Portal portal)`
+
+This function renders the duplicate of the entity as sliced. It is mandatory.
+
 - `advanceAnimations(Entity entity)`:
 
 This function is not mandatory and you most likely won't need it. It is called at the very end, after everything has been rendered. It is meant to advance animations.
