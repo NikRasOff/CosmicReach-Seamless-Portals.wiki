@@ -15,7 +15,7 @@ If everything is done correctly, upon reloading gradle, the jar should appear as
 ### Entity renderers
 For each entity you want to add a custom renderer to, create a class implementing `IPortalEntityRenderer`.
 
-Within the class, there can be two functions:
+Within the class, there can be these functions:
 
 - `render(Entity entity, Camera renderCamera)`:
 
